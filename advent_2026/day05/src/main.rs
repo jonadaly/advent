@@ -1,5 +1,5 @@
-use std::{collections::HashSet, fs, println};
 use itertools::iproduct;
+use std::{collections::HashSet, fs, println};
 
 #[derive(Debug)]
 enum Button {
@@ -24,7 +24,11 @@ fn parse_button(raw: &str) -> Button {
     } else if label == "bksp" {
         Button::Backspace
     } else {
-        Button::Append(label.parse().unwrap_or_else(|_| panic!("Couldn't parse: {raw}")))
+        Button::Append(
+            label
+                .parse()
+                .unwrap_or_else(|_| panic!("Couldn't parse: {raw}")),
+        )
     }
 }
 
@@ -36,7 +40,7 @@ fn press_button(button: &Button, val: i64) -> i64 {
         Button::Replace(from, to) => val.to_string().replace(from, to).parse().unwrap(),
         Button::Octal => format!("{val:o}").parse().unwrap(),
         Button::Backspace => val / 10, // rounding down
-    }
+    };
 }
 
 fn dfs(buttons: &[Button], val: i64, seen: &mut HashSet<i64>) {
@@ -66,6 +70,12 @@ fn main() {
     let mut possible_p2: HashSet<i64> = HashSet::new();
     dfs(&buttons, 0, &mut possible_p2);
 
-    println!("Part 1: sum of possibilities is {}", possible_p1.iter().sum::<i64>()); // 15355
-    println!("Part 2: sum of possibilities is {}", possible_p2.iter().sum::<i64>()); // 43548514
+    println!(
+        "Part 1: sum of possibilities is {}",
+        possible_p1.iter().sum::<i64>()
+    ); // 15355
+    println!(
+        "Part 2: sum of possibilities is {}",
+        possible_p2.iter().sum::<i64>()
+    ); // 43548514
 }
