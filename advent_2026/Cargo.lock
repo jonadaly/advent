@@ -52,6 +52,13 @@ name = "day04"
 version = "0.1.0"
 
 [[package]]
+name = "day05"
+version = "0.1.0"
+dependencies = [
+ "itertools",
+]
+
+[[package]]
 name = "day07"
 version = "0.1.0"
 dependencies = [
