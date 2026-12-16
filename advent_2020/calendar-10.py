@@ -11,7 +11,7 @@ differences = np.diff(adapters)
 # Part 1
 number_of_ones = sum(1 for d in differences if d == 1)
 number_of_threes = sum(1 for d in differences if d == 3)
-print(f"Part 1: Product is {number_of_ones*number_of_threes}")
+print(f"Part 1: Product is {number_of_ones * number_of_threes}")
 
 ways = [1, *np.zeros(adapters[-1])]
 for a in adapters[1:]:

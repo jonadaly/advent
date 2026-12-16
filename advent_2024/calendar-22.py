@@ -1,7 +1,6 @@
 from collections import defaultdict, deque
 from pathlib import Path
 
-
 numbers = Path("22.txt").read_text().strip().split("\n")
 
 

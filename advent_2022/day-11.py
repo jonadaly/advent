@@ -1,9 +1,9 @@
 import operator
+from collections.abc import Callable
 from copy import deepcopy
 from dataclasses import dataclass
 from functools import reduce
 from pathlib import Path
-from typing import Callable
 
 Operator = Callable[[int, int], int]
 

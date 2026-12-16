@@ -60,12 +60,10 @@ while True:
                     )
                     if (manh_dist - nanobot[3]) // step <= 0:
                         count += 1
-                if count > best_count:
-                    best_count = count
-                    best_answer = abs(x) + abs(y) + abs(z)
-                    best_spot = (x, y, z)
-                elif count == best_count and (
-                    best_answer is None or abs(x) + abs(y) + abs(z) < best_answer
+                if (
+                    count > best_count
+                    or count == best_count
+                    and (best_answer is None or abs(x) + abs(y) + abs(z) < best_answer)
                 ):
                     best_count = count
                     best_answer = abs(x) + abs(y) + abs(z)

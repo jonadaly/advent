@@ -1,7 +1,6 @@
 import re
 from collections import defaultdict
 from pathlib import Path
-from typing import List
 
 lines = Path("14.txt").read_text().strip().split("\n")
 
@@ -13,7 +12,7 @@ for line in lines:
         mask = line[7:]
         continue
     address, value = re.match(r"^mem\[(\d+)\] = (\d+)$", line).groups()
-    binary_value = "{0:b}".format(int(value))
+    binary_value = f"{int(value):b}"
     binary_value = "0" * (len(mask) - len(binary_value)) + binary_value
     result = ["0"] * len(binary_value)
     for i, v in enumerate(mask):
@@ -31,7 +30,7 @@ print(f"Part 1: sum is {sum(memory.values())}")
 
 
 # Part 2
-def find_poss_addresses(address) -> List[str]:
+def find_poss_addresses(address) -> list[str]:
     results = []
     i_first_x = address.find("X")
     if i_first_x == -1:
@@ -53,7 +52,7 @@ for line in lines:
         mask = line[7:]
         continue
     address, value = re.match(r"^mem\[(\d+)\] = (\d+)$", line).groups()
-    binary_address = "{0:b}".format(int(address))
+    binary_address = f"{int(address):b}"
     binary_address = "0" * (len(mask) - len(binary_address)) + binary_address
     result = ["0"] * len(binary_address)
     for i, v in enumerate(mask):

@@ -1,7 +1,6 @@
 from collections import deque
 from pathlib import Path
 
-
 raw_input = Path("18.txt").read_text().strip().split("\n")
 byte_positions = [
     complex(int(line.split(",")[0]), int(line.split(",")[1])) for line in raw_input

@@ -1,6 +1,5 @@
 import re
 from pathlib import Path
-from typing import Optional
 
 sensors: list[str] = Path("day-15-input.txt").read_text().strip().split("\n")
 
@@ -20,7 +19,10 @@ for sensor in sensors:
 
 
 def find_impossible_positions(i_row: int):
-    """Calculates the ranges of x values that are impossible for the beacons to occupy""" ""
+    (
+        """Calculates the ranges of x values that are impossible for the beacons to occupy"""
+        ""
+    )
     taken: list[tuple[int, int]] = []
     for i in range(len(all_sensors)):
         sensor_x, sensor_y = all_sensors[i]
@@ -33,7 +35,7 @@ def find_impossible_positions(i_row: int):
 
 
 def combine(
-    all: list[tuple[int, int]], limit: Optional[int] = None
+    all: list[tuple[int, int]], limit: int | None = None
 ) -> list[tuple[int, int]]:
     """Combines a list of ranges into as few ranges as possible."""
     all.sort()
@@ -52,8 +54,7 @@ def combine(
     for x, y in new_ranges:
         if x > limit:
             continue
-        if y > limit:
-            y = limit
+        y = min(y, limit)
         updated_ranges.append((x, y))
     return updated_ranges
 
@@ -71,6 +72,6 @@ for i_row in range(SEARCH_SPACE * 2):
     if len(combined_range) > 1:
         # There's a gap in the range.
         print(
-            f"Part 2: tuning frequency is {(combined_range[0][1] + 1)*SEARCH_SPACE*2 + i_row}"
+            f"Part 2: tuning frequency is {(combined_range[0][1] + 1) * SEARCH_SPACE * 2 + i_row}"
         )
         break

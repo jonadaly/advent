@@ -1,5 +1,4 @@
 from pathlib import Path
-from typing import Dict, List, Tuple
 
 
 def print_slice(cubes, idepth, itime):
@@ -11,12 +10,12 @@ def print_slice(cubes, idepth, itime):
             min(k[1] for k in cubes.keys()), max(k[1] for k in cubes.keys()) + 1
         ):
             print("#" if cubes[i, j, idepth, itime] else ".", end="")
-        print("")
+        print()
 
 
 lines = Path("17.txt").read_text().strip().split("\n")
 
-cubes: Dict[Tuple[int, int, int, int], bool] = {}
+cubes: dict[tuple[int, int, int, int], bool] = {}
 for irow, row in enumerate(lines):
     for icol, char in enumerate(row):
         cubes[(irow, icol, 0, 0)] = char == "#"
@@ -66,7 +65,7 @@ for irow, row in enumerate(lines):
 # print(f"Part 1: {n_active} cubes are active")
 
 # Part 2
-NEARBY: List[Tuple[int, int, int, int]] = []
+NEARBY: list[tuple[int, int, int, int]] = []
 for i in [-1, 0, 1]:
     for j in [-1, 0, 1]:
         for k in [-1, 0, 1]:
@@ -75,18 +74,12 @@ for i in [-1, 0, 1]:
 NEARBY.remove((0, 0, 0, 0))
 for gen in range(1, 7):
     new_cubes = {**cubes}
-    for i in range(
-        min(k[0] for k in cubes.keys()) - 1, max(k[0] for k in cubes.keys()) + 2
-    ):
-        for j in range(
-            min(k[1] for k in cubes.keys()) - 1, max(k[1] for k in cubes.keys()) + 2
-        ):
-            for z in range(
-                min(k[2] for k in cubes.keys()) - 1, max(k[2] for k in cubes.keys()) + 2
-            ):
+    for i in range(min(k[0] for k in cubes) - 1, max(k[0] for k in cubes) + 2):
+        for j in range(min(k[1] for k in cubes) - 1, max(k[1] for k in cubes) + 2):
+            for z in range(min(k[2] for k in cubes) - 1, max(k[2] for k in cubes) + 2):
                 for t in range(
-                    min(k[3] for k in cubes.keys()) - 1,
-                    max(k[3] for k in cubes.keys()) + 2,
+                    min(k[3] for k in cubes) - 1,
+                    max(k[3] for k in cubes) + 2,
                 ):
                     old_active = cubes.get((i, j, z, t), False)
                     new_active = False

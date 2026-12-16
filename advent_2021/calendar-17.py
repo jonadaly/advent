@@ -1,6 +1,5 @@
 import re
 from pathlib import Path
-from typing import Tuple
 
 target_area_raw = Path("17.txt").read_text().strip()
 
@@ -12,7 +11,7 @@ target_x_min, target_x_max, target_y_min, target_y_max = (
 )
 
 
-def run_simulation(_x_dot: int, _y_dot: int) -> Tuple[bool, int]:
+def run_simulation(_x_dot: int, _y_dot: int) -> tuple[bool, int]:
     x = 0
     y = 0
     _max_y = 0

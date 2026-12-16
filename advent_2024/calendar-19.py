@@ -1,7 +1,6 @@
 import functools
 from pathlib import Path
 
-
 available_raw, _, *required = Path("19.txt").read_text().strip().split("\n")
 available = available_raw.split(", ")
 

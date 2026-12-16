@@ -9,8 +9,8 @@ numbers.sort()
 # Part 1
 for n in numbers:
     if 2020 - n in numbers:
-        print(f"Found numbers {n} and {2020-n}")
-        print(f"Numbers multiply to {n*(2020-n)}")
+        print(f"Found numbers {n} and {2020 - n}")
+        print(f"Numbers multiply to {n * (2020 - n)}")
         break
 
 # Part 2
@@ -19,5 +19,5 @@ for n in numbers:
     for m in numbers:
         if complement - m in numbers:
             print(f"Found numbers {m}, {complement - m}, {n}")
-            print(f"Numbers multiply to {m*(complement - m)*n}")
+            print(f"Numbers multiply to {m * (complement - m) * n}")
             break

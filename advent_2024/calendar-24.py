@@ -1,7 +1,6 @@
 import operator
-from pathlib import Path
 import re
-
+from pathlib import Path
 
 raw_inputs, raw_gates = Path("24.txt").read_text().strip().split("\n\n")
 wires: dict[str, int] = {
@@ -34,9 +33,9 @@ def get_integer(label: str) -> int:
     )
 
 
-print(f"Part 1: Z value is {get_integer("z")}")
+print(f"Part 1: Z value is {get_integer('z')}")
 
-z_msb_label = sorted({output for output in wires.keys() if output.startswith("z")})[-1]
+z_msb_label = sorted({output for output in wires if output.startswith("z")})[-1]
 
 
 # This looks like a ripple carry adder: https://en.wikipedia.org/wiki/Adder_(electronics)#Ripple-carry_adder
@@ -77,4 +76,4 @@ def is_valid_gate(gate: tuple[str, ...]) -> bool:
 
 
 swapped = {g[3] for g in gates if not is_valid_gate(g)}
-print(f"Part 2: following wires are swapped: {",".join(sorted(list(swapped)))}")
+print(f"Part 2: following wires are swapped: {','.join(sorted(list(swapped)))}")

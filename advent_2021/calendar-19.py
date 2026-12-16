@@ -3,7 +3,6 @@ import math
 import re
 from collections import defaultdict, deque
 from pathlib import Path
-from typing import Dict
 
 import numpy as np
 
@@ -32,7 +31,7 @@ for i in range(4):
 scanners = []
 for scanner_raw in scanners_raw:
     distances = []
-    fingerprints: Dict[tuple, list] = defaultdict(list)
+    fingerprints: dict[tuple, list] = defaultdict(list)
     raw_header, *raw_coord_lines = scanner_raw.split("\n")
     scanner_id = int(re.match(r"^--- scanner (\d+) ---$", raw_header).groups()[0])
     coordinates = [tuple(map(int, r.split(","))) for r in raw_coord_lines]

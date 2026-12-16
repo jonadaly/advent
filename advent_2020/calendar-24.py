@@ -1,14 +1,13 @@
 import math
 import re
 from pathlib import Path
-from typing import Dict, Tuple
 
 paths = Path("24.txt").read_text().strip().split("\n")
 sin_60 = math.sin(math.pi / 3)
 cos_60 = math.cos(math.pi / 3)
 
 # Part 1
-tiles: Dict[Tuple[float, float], bool] = {}
+tiles: dict[tuple[float, float], bool] = {}
 for path in paths:
     trimmed_path = (
         path.replace("ne", "").replace("sw", "").replace("se", "").replace("nw", "")
@@ -45,13 +44,13 @@ print(f"Part 1: {n_black} tiles are black")
 # plt.show()
 
 
-def round_for_comparison(coords: Tuple[float, float]) -> Tuple[float, float]:
+def round_for_comparison(coords: tuple[float, float]) -> tuple[float, float]:
     return (round(coords[0], 2), round(coords[1], 2))
 
 
 def advance_day(
-    tiles: Dict[Tuple[float, float], bool]
-) -> Dict[Tuple[float, float], bool]:
+    tiles: dict[tuple[float, float], bool],
+) -> dict[tuple[float, float], bool]:
     # add surrounding white tiles.
     expanded_tiles = tiles.copy()
     for coords, flipped in tiles.items():
@@ -105,7 +104,7 @@ def advance_day(
 for i in range(100):
     tiles = advance_day(tiles)
     n_black = sum(tiles.values())
-    print(f"After {i+1} iteration, {n_black} tiles are black")
+    print(f"After {i + 1} iteration, {n_black} tiles are black")
     # print(len(new_tiles))
     # import pprint
     # pprint.pprint(new_tiles)

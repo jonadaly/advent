@@ -35,7 +35,7 @@ def compare_iterative(a: list | int, b: list | int) -> int:
         sub_order = compare_iterative(left, right)
         if sub_order != DUNNO:
             return sub_order
-    return DUNNO  # Can't get here, but satisfies mypy
+    return DUNNO  # Unreachable
 
 
 results: dict[int, int] = {}

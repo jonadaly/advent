@@ -49,7 +49,6 @@ while True:
     new_area = np.copy(area)
     for i_row, row in enumerate(area):
         for i_col, element in enumerate(row):
-
             N = np.flip(area[:i_row, i_col])
             S = area[i_row + 1 :, i_col]
             E = area[i_row, i_col + 1 :]

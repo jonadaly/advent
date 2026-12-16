@@ -1,7 +1,7 @@
 import operator
-from pathlib import Path
+from collections.abc import Callable
 from itertools import product
-from typing import Callable
+from pathlib import Path
 
 raw_ops = Path("07.txt").read_text().strip().split("\n")
 

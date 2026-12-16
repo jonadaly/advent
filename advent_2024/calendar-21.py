@@ -1,7 +1,6 @@
 from functools import cache
 from pathlib import Path
 
-
 codes = Path("21.txt").read_text().strip().split("\n")
 
 keypad = {

@@ -1,7 +1,6 @@
 import math
 import string
 from itertools import product
-from typing import Optional
 
 import numpy as np
 from pathfinding.core.diagonal_movement import DiagonalMovement
@@ -34,7 +33,7 @@ class CustomFinder(AStarFinder):
         self,
         grid: Grid,
         node: Node,
-        diagonal_movement: Optional[DiagonalMovement] = None,
+        diagonal_movement: DiagonalMovement | None = None,
     ) -> list[Node]:
         return [
             node_b
@@ -56,7 +55,7 @@ print(f"Part 1: took {find_path(start, finish)} steps from {start} to {finish}")
 
 # Part 2 takes about 10 seconds.
 min_steps = math.inf
-for (i, j) in product(range(TERRAIN.shape[0]), range(TERRAIN.shape[1])):
+for i, j in product(range(TERRAIN.shape[0]), range(TERRAIN.shape[1])):
     if TERRAIN[i, j] != "a":
         continue  # Not a start point
     steps = find_path((i, j), finish)

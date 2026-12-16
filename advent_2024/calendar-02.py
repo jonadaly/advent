@@ -2,7 +2,6 @@ from pathlib import Path
 
 import numpy as np
 
-
 raw_input = Path("02.txt").read_text().strip().split("\n")
 reports = [list(map(int, r.split())) for r in raw_input]
 

@@ -2,13 +2,12 @@ import ast
 import itertools
 import math
 from pathlib import Path
-from typing import Optional
 
 
 def build_tree(
     value: list,
-    tree: Optional[dict] = None,
-    node_id: Optional[int] = 1,
+    tree: dict | None = None,
+    node_id: int | None = 1,
 ):
     """
     Use this pattern for ids:
@@ -36,7 +35,7 @@ def explode_or_split(tree_original: dict) -> dict:
     tree = tree_original.copy()  # Don't mutate the original, silly!
 
     # Sort binary representation of keys alphabetically. This gives node traversal order (depth first, left to right).
-    keys = sorted(tree.keys(), key=lambda n: "{0:b}".format(n))
+    keys = sorted(tree.keys(), key=lambda n: f"{n:b}")
 
     # First, try to explode.
     for i_order, node_id in enumerate(keys):

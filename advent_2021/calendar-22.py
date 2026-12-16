@@ -1,7 +1,6 @@
 import re
 from collections import Counter
 from pathlib import Path
-from typing import Optional
 
 instructions_raw = Path("22.txt").read_text().strip().split("\n")
 instructions = []
@@ -31,7 +30,7 @@ print(f"Part 1: {len(part1_cubes_on)} cubes are switched on after initialisation
 # Part 2
 
 
-def get_overlap(cube1: tuple, cube2: tuple) -> Optional[tuple]:
+def get_overlap(cube1: tuple, cube2: tuple) -> tuple | None:
     """
     Returns the coordinates of overlaps between two cuboids. Coordinates are in the form:
     (x1, x2, y1, y2, z1, z2)

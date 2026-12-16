@@ -33,5 +33,5 @@ basin_size = sorted([len(p.coords) for p in props], reverse=True)
 
 print(f"Part 1: risk_level is {risk_level}")
 print(
-    f"Part 2: product of largest 3 basins is {basin_size[0] * basin_size[1]*basin_size[2]}"
+    f"Part 2: product of largest 3 basins is {basin_size[0] * basin_size[1] * basin_size[2]}"
 )

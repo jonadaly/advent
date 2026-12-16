@@ -1,7 +1,6 @@
 from collections import defaultdict
 from pathlib import Path
 
-
 raw_pairs = Path("23.txt").read_text().strip().split("\n")
 
 pairs = [tuple(r.split("-")) for r in raw_pairs]
@@ -29,4 +28,4 @@ for network in networks:
         if all((computer, d) in all_connections for d in network):
             network.add(computer)
 biggest_network = sorted(max(networks, key=len))
-print(f"Part 2: the biggest network is {",".join(biggest_network)}")
+print(f"Part 2: the biggest network is {','.join(biggest_network)}")

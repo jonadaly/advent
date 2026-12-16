@@ -7,7 +7,7 @@ from py2neo import Graph
 graph = Graph(host="localhost")
 graph.delete_all()
 raw_rules = Path("07-example.txt").read_text().strip()
-rules = re.findall(r"^(.+) bags contain (.+)\.$", raw_rules, re.M)
+rules = re.findall(r"^(.+) bags contain (.+)\.$", raw_rules, re.MULTILINE)
 
 for outer_colour, _ in rules:
     graph.run("CREATE (b:Bag {colour: {colour}}) RETURN b", {"colour": outer_colour})

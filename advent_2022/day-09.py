@@ -13,7 +13,7 @@ def track_tail(knots: int) -> set[tuple[int, int]]:
     for instruction in instructions:
         direction, amount = instruction.split(" ")
         for _ in range(int(amount)):
-            match (direction):
+            match direction:
                 case "R":
                     pos[0] = move(pos[0], (1, 0))
                 case "L":
@@ -25,7 +25,7 @@ def track_tail(knots: int) -> set[tuple[int, int]]:
             # Update tail
             for i in range(1, knots):
                 diff = (pos[i - 1][0] - pos[i][0], pos[i - 1][1] - pos[i][1])
-                match (diff):
+                match diff:
                     case (2, 0):
                         pos[i] = move(pos[i], (1, 0))
                     case (-2, 0):

@@ -83,7 +83,7 @@ for i in range(1000000000):
             # 	print(f"{j}: {pattern_start + ((j - pattern_start) % (1 + pattern_end - pattern_start))}")
             # print(ind_temp, ind_temp2, ind)
             print(
-                f"Part 2: {n_woods[ind]} woods and {n_lumbers[ind]} lumberyards, score: {n_woods[ind]*n_lumbers[ind]}"
+                f"Part 2: {n_woods[ind]} woods and {n_lumbers[ind]} lumberyards, score: {n_woods[ind] * n_lumbers[ind]}"
             )
             break
 
@@ -92,5 +92,5 @@ for i in range(1000000000):
 
     if i == 9:
         print(
-            f"Part 1: {n_woods_this} woods and {n_lumbers_this} lumberyards, score: {n_woods_this*n_lumbers_this}"
+            f"Part 1: {n_woods_this} woods and {n_lumbers_this} lumberyards, score: {n_woods_this * n_lumbers_this}"
         )

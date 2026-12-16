@@ -1,6 +1,7 @@
-import numpy as np
-from pathlib import Path
 import re
+from pathlib import Path
+
+import numpy as np
 
 raw_machines = Path("13.txt").read_text().strip().split("\n\n")
 

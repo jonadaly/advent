@@ -1,4 +1,5 @@
 from pathlib import Path
+
 import numpy as np
 
 raw_input = Path("06.txt").read_text().strip().split("\n")

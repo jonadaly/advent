@@ -1,10 +1,9 @@
 import re
 from pathlib import Path
-from typing import Dict, List, Set
 
 raw_foods = Path("21.txt").read_text().strip().split("\n")
 
-foods: List[Dict] = []
+foods: list[dict] = []
 for food in raw_foods:
     groups = re.match(r"^(.+) \(contains (.+)\)$", food).groups()
     foods.append(
@@ -13,10 +12,10 @@ for food in raw_foods:
             "allergens": set(groups[1].split(", ")),
         }
     )
-all_allergens: Set[str] = set().union(*[f["allergens"] for f in foods])
-all_ingredients: Set[str] = set().union(*[f["ingredients"] for f in foods])
+all_allergens: set[str] = set().union(*[f["allergens"] for f in foods])
+all_ingredients: set[str] = set().union(*[f["ingredients"] for f in foods])
 
-allergen_map: Dict[str, str] = {}
+allergen_map: dict[str, str] = {}
 while len(allergen_map) < len(all_allergens):
     for allergen in all_allergens:
         possible_ingredients = all_ingredients.copy()

@@ -11,7 +11,7 @@ def solve_stone(_stone: int, n: int) -> int:
         return 1
     if _stone == 0:
         return solve_stone(1, n - 1)
-    if len((str_s := str(_stone))) % 2 == 1:
+    if len(str_s := str(_stone)) % 2 == 1:
         return solve_stone(_stone * 2024, n - 1)
     stone_1 = int(str_s[: len(str_s) // 2])
     stone_2 = int(str_s[len(str_s) // 2 :])

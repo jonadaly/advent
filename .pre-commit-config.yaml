@@ -1,17 +1,19 @@
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v5.0.0
+    rev: v6.0.0
     hooks:
       - id: check-yaml
       - id: end-of-file-fixer
       - id: trailing-whitespace
-  - repo: "https://github.com/pre-commit/mirrors-mypy"
-    rev: "v1.13.0"
+  - repo: https://github.com/astral-sh/ty-pre-commit
+    rev: v1.3.0
     hooks:
-      - id: "mypy"
+      - id: ty
+        always_run: false
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.8.1
+    rev: v0.17.7
     hooks:
-      - id: ruff
-        args: [ --fix ]
+      - id: ruff-check
+        # Keep the original Ruff rule set explicit across upgrades.
+        args: [--fix, "--select=E4,E7,E9,F"]
       - id: ruff-format

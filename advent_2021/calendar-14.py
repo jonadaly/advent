@@ -3,7 +3,7 @@ from pathlib import Path
 
 polymer, rules = Path("14.txt").read_text().strip().split("\n\n")
 pairs = zip(polymer.strip(), polymer.strip()[1:])
-pair_counter = Counter(("".join(p) for p in pairs))
+pair_counter = Counter("".join(p) for p in pairs)
 letter_counter = Counter(c for c in polymer.strip())
 for i in range(40):
     pair_counter_increment = Counter()

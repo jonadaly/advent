@@ -1,9 +1,9 @@
 import re
 from collections import defaultdict
+from collections.abc import Generator
 from dataclasses import dataclass
 from itertools import product
 from pathlib import Path
-from typing import Generator
 
 valves_raw: list[str] = Path("day-16-input.txt").read_text().strip().split("\n")
 
@@ -81,12 +81,12 @@ valves: dict[str, Valve] = {v.id: v for v in map(Valve.parse_raw, valves_raw)}
 # Find distances between each pair of valves. There is an algorithm for this: Floyd-Warshall.
 distances: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(lambda: 999))
 # Initialise known distances
-for v in valves.keys():
+for v in valves:
     distances[v][v] = 0
     for c in valves[v].children:
         distances[v][c] = 1
 # For each pair of valves, iterate through the other valves and see if we can find a shorter path.
-for (i, j, k) in product(valves, valves, valves):
+for i, j, k in product(valves, valves, valves):
     distances[j][k] = min(distances[j][k], distances[j][i] + distances[i][k])
 
 # Part 1: just need the best scoring path.

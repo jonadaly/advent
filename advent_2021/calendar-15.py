@@ -29,7 +29,7 @@ for i_row in range(5):
     for i_col in range(5):
         tiled_area[
             i_row * height : (i_row + 1) * height, i_col * width : (i_col + 1) * width
-        ] = (np.mod(first_area + i_row + i_col - 1, 9) + 1)
+        ] = np.mod(first_area + i_row + i_col - 1, 9) + 1
 
 path_cost_part1 = calculate_path_cost(first_area)
 print(f"Part 1: path cost is {path_cost_part1}")

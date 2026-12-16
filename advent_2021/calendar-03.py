@@ -22,7 +22,7 @@ for d in range(N_DIGITS):
 gamma_rate = "".join(gamma_rate_totals)
 epsilon_rate = "".join(epsilon_rate_totals)
 print(
-    f"Part 1: gamma rate is {gamma_rate}, epsilon rate is {epsilon_rate}, product is {int(gamma_rate, 2)*int(epsilon_rate, 2)}"
+    f"Part 1: gamma rate is {gamma_rate}, epsilon rate is {epsilon_rate}, product is {int(gamma_rate, 2) * int(epsilon_rate, 2)}"
 )
 
 

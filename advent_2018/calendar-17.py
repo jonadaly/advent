@@ -132,7 +132,6 @@ free_water = [(500, 0)]
 
 
 while True:
-
     if len(free_water) == 0:
         break
 

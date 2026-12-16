@@ -1,7 +1,6 @@
-from enum import Enum
 import heapq
+from enum import Enum
 from pathlib import Path
-
 
 raw_input = Path("16.txt").read_text().strip().split("\n")
 map = [list(line) for line in raw_input]

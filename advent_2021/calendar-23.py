@@ -1,5 +1,3 @@
-from typing import List, Tuple
-
 import networkx as nx
 from networkx import shortest_path, shortest_path_length
 
@@ -94,12 +92,12 @@ def print_state(_state: list):
     print("  #########  ")
 
 
-def find_possible_moves(_state: list) -> List[Tuple[List, int]]:
+def find_possible_moves(_state: list) -> list[tuple[list, int]]:
     """
     Finds all possible moves from the specifed state and returns a list of tuples, where the first element is
     the new state after the move, and the second element is the cost of getting to the new state.
     """
-    possible_moves: List[Tuple[list, int]] = []
+    possible_moves: list[tuple[list, int]] = []
 
     # See if any of the ones in the hall can move.
     for i_start, s in enumerate(_state[:11]):
@@ -167,7 +165,7 @@ def build_graph(_graph, _state, depth):
     if len(possible_moves) == 0:
         # print("DEAD END")
         return
-    print(f"{'-'*depth}> (depth {depth}) found {len(possible_moves)} possible moves")
+    print(f"{'-' * depth}> (depth {depth}) found {len(possible_moves)} possible moves")
     for new_state, cost in possible_moves:
         if not state_graph.has_node("".join(new_state)):
             state_graph.add_node("".join(new_state))

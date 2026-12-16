@@ -1,0 +1,1519 @@
+{
+  "version": 0,
+  "files": {
+    "advent_2018/calendar-03-1.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 19,
+        "endColumn": 29,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 18,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 16,
+        "endColumn": 26,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 17,
+        "endColumn": 27,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 19,
+        "endColumn": 29,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 18,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 16,
+        "endColumn": 26,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 17,
+        "endColumn": 27,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 37,
+        "endColumn": 47,
+        "lineCount": 1
+      }
+    ],
+    "advent_2018/calendar-04.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 17,
+        "endColumn": 29,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 11,
+        "endColumn": 23,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 19,
+        "endColumn": 70,
+        "lineCount": 1
+      }
+    ],
+    "advent_2018/calendar-07.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 15,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 36,
+        "endColumn": 46,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 8,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2018/calendar-08.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 12,
+        "lineCount": 1
+      }
+    ],
+    "advent_2018/calendar-09.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 12,
+        "lineCount": 1
+      }
+    ],
+    "advent_2018/calendar-10.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 15,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 37,
+        "endColumn": 48,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 37,
+        "endColumn": 48,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 35,
+        "endColumn": 46,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 35,
+        "endColumn": 46,
+        "lineCount": 1
+      },
+      {
+        "rule": "unsupported-operator",
+        "startColumn": 12,
+        "endColumn": 21,
+        "lineCount": 1
+      }
+    ],
+    "advent_2018/calendar-11.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 10,
+        "lineCount": 1
+      }
+    ],
+    "advent_2018/calendar-13.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2018/calendar-15.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 39,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 26,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 30,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-assignment",
+        "startColumn": 16,
+        "endColumn": 46,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-assignment",
+        "startColumn": 8,
+        "endColumn": 46,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-assignment",
+        "startColumn": 8,
+        "endColumn": 42,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 19,
+        "endColumn": 23,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-assignment",
+        "startColumn": 12,
+        "endColumn": 54,
+        "lineCount": 1
+      }
+    ],
+    "advent_2018/calendar-17.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 14,
+        "endColumn": 50,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 14,
+        "endColumn": 50,
+        "lineCount": 1
+      }
+    ],
+    "advent_2018/calendar-18.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2018/calendar-22.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 21,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2018/calendar-23.py": [
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 12,
+        "endColumn": 25,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 12,
+        "endColumn": 25,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 12,
+        "endColumn": 25,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 12,
+        "endColumn": 25,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 13,
+        "endColumn": 25,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 34,
+        "endColumn": 46,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 13,
+        "endColumn": 25,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 34,
+        "endColumn": 46,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 13,
+        "endColumn": 25,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 34,
+        "endColumn": 46,
+        "lineCount": 1
+      }
+    ],
+    "advent_2018/calendar-24.py": [
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 16,
+        "endColumn": 27,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 13,
+        "endColumn": 24,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 12,
+        "endColumn": 23,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 17,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 18,
+        "endColumn": 29,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 21,
+        "endColumn": 32,
+        "lineCount": 1
+      }
+    ],
+    "advent_2018/graph.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 15,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 15,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 33,
+        "endColumn": 72,
+        "lineCount": 1
+      }
+    ],
+    "advent_2020/calendar-02.py": [
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 37,
+        "endColumn": 50,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 38,
+        "endColumn": 51,
+        "lineCount": 1
+      }
+    ],
+    "advent_2020/calendar-03.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2020/calendar-04.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 19,
+        "lineCount": 1
+      }
+    ],
+    "advent_2020/calendar-07.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 11,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 16,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 23,
+        "endColumn": 35,
+        "lineCount": 1
+      }
+    ],
+    "advent_2020/calendar-09.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 28,
+        "endColumn": 42,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 50,
+        "endColumn": 64,
+        "lineCount": 1
+      }
+    ],
+    "advent_2020/calendar-10.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2020/calendar-11.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2020/calendar-12.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2020/calendar-14.py": [
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 21,
+        "endColumn": 69,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 30,
+        "endColumn": 34,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 26,
+        "endColumn": 30,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 21,
+        "endColumn": 69,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 32,
+        "endColumn": 36,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 26,
+        "endColumn": 30,
+        "lineCount": 1
+      }
+    ],
+    "advent_2020/calendar-16.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 13,
+        "endColumn": 78,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-assignment",
+        "startColumn": 4,
+        "endColumn": 5,
+        "lineCount": 3
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 26,
+        "endColumn": 32,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-assignment",
+        "startColumn": 12,
+        "endColumn": 46,
+        "lineCount": 1
+      }
+    ],
+    "advent_2020/calendar-18.py": [
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 17,
+        "endColumn": 69,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 17,
+        "endColumn": 75,
+        "lineCount": 1
+      }
+    ],
+    "advent_2020/calendar-19.py": [
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 13,
+        "endColumn": 56,
+        "lineCount": 1
+      }
+    ],
+    "advent_2020/calendar-20.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 11,
+        "endColumn": 31,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 8,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 11,
+        "endColumn": 31,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 8,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 11,
+        "endColumn": 31,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 8,
+        "endColumn": 28,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 11,
+        "endColumn": 24,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-explicit-return",
+        "startColumn": 11,
+        "endColumn": 21,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-implicit-return",
+        "startColumn": 36,
+        "endColumn": 39,
+        "lineCount": 1
+      }
+    ],
+    "advent_2020/calendar-21.py": [
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 13,
+        "endColumn": 63,
+        "lineCount": 1
+      }
+    ],
+    "advent_2021/calendar-01.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2021/calendar-02.py": [
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 24,
+        "endColumn": 73,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 24,
+        "endColumn": 73,
+        "lineCount": 1
+      }
+    ],
+    "advent_2021/calendar-04.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2021/calendar-05.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 13,
+        "endColumn": 71,
+        "lineCount": 1
+      }
+    ],
+    "advent_2021/calendar-07.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2021/calendar-09.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 12,
+        "lineCount": 1
+      }
+    ],
+    "advent_2021/calendar-11.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2021/calendar-13.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2021/calendar-15.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 39,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 26,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 32,
+        "lineCount": 1
+      }
+    ],
+    "advent_2021/calendar-16.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 14,
+        "lineCount": 1
+      },
+      {
+        "rule": "unsupported-operator",
+        "startColumn": 56,
+        "endColumn": 65,
+        "lineCount": 1
+      },
+      {
+        "rule": "unsupported-operator",
+        "startColumn": 56,
+        "endColumn": 65,
+        "lineCount": 1
+      },
+      {
+        "rule": "unsupported-operator",
+        "startColumn": 15,
+        "endColumn": 27,
+        "lineCount": 1
+      }
+    ],
+    "advent_2021/calendar-17.py": [
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 20,
+        "endColumn": 32,
+        "lineCount": 1
+      }
+    ],
+    "advent_2021/calendar-18.py": [
+      {
+        "rule": "unsupported-operator",
+        "startColumn": 37,
+        "endColumn": 48,
+        "lineCount": 1
+      },
+      {
+        "rule": "unsupported-operator",
+        "startColumn": 38,
+        "endColumn": 49,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 22,
+        "endColumn": 26,
+        "lineCount": 1
+      }
+    ],
+    "advent_2021/calendar-19.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 21,
+        "endColumn": 76,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-assignment",
+        "startColumn": 0,
+        "endColumn": 43,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 24,
+        "endColumn": 38,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 46,
+        "endColumn": 75,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-iterable",
+        "startColumn": 22,
+        "endColumn": 53,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 28,
+        "endColumn": 60,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 28,
+        "endColumn": 60,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 28,
+        "endColumn": 60,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 28,
+        "endColumn": 60,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 28,
+        "endColumn": 60,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 28,
+        "endColumn": 60,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 28,
+        "endColumn": 60,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 28,
+        "endColumn": 60,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 28,
+        "endColumn": 60,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 28,
+        "endColumn": 60,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 28,
+        "endColumn": 60,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 28,
+        "endColumn": 64,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 28,
+        "endColumn": 64,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 28,
+        "endColumn": 64,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 28,
+        "endColumn": 64,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 28,
+        "endColumn": 64,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-iterable",
+        "startColumn": 26,
+        "endColumn": 42,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 31,
+        "endColumn": 40,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 65,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 65,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 65,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 65,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 65,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 65,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 65,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 65,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 65,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 65,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 65,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 65,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 65,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 65,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 65,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 48,
+        "endColumn": 69,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 48,
+        "endColumn": 69,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 48,
+        "endColumn": 69,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 48,
+        "endColumn": 69,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 48,
+        "endColumn": 69,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 48,
+        "endColumn": 69,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 48,
+        "endColumn": 69,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 48,
+        "endColumn": 69,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 48,
+        "endColumn": 69,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 48,
+        "endColumn": 69,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 48,
+        "endColumn": 69,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 48,
+        "endColumn": 69,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 48,
+        "endColumn": 69,
+        "lineCount": 1
+      },
+      {
+        "rule": "unsupported-operator",
+        "startColumn": 40,
+        "endColumn": 60,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-iterable",
+        "startColumn": 25,
+        "endColumn": 56,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-iterable",
+        "startColumn": 51,
+        "endColumn": 82,
+        "lineCount": 1
+      },
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 32,
+        "endColumn": 70,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 26,
+        "endColumn": 62,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 29,
+        "endColumn": 31,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 29,
+        "endColumn": 34,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 29,
+        "endColumn": 34,
+        "lineCount": 1
+      },
+      {
+        "rule": "unsupported-operator",
+        "startColumn": 29,
+        "endColumn": 42,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 37,
+        "endColumn": 39,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 37,
+        "endColumn": 42,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 37,
+        "endColumn": 42,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 50,
+        "endColumn": 52,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 50,
+        "endColumn": 55,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 50,
+        "endColumn": 55,
+        "lineCount": 1
+      },
+      {
+        "rule": "unsupported-operator",
+        "startColumn": 50,
+        "endColumn": 63,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 58,
+        "endColumn": 60,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 58,
+        "endColumn": 63,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 58,
+        "endColumn": 63,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 71,
+        "endColumn": 73,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 71,
+        "endColumn": 76,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 71,
+        "endColumn": 76,
+        "lineCount": 1
+      },
+      {
+        "rule": "unsupported-operator",
+        "startColumn": 71,
+        "endColumn": 84,
+        "lineCount": 1
+      },
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 79,
+        "endColumn": 81,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 79,
+        "endColumn": 84,
+        "lineCount": 1
+      },
+      {
+        "rule": "not-subscriptable",
+        "startColumn": 79,
+        "endColumn": 84,
+        "lineCount": 1
+      }
+    ],
+    "advent_2021/calendar-20.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 14,
+        "lineCount": 1
+      }
+    ],
+    "advent_2021/calendar-22.py": [
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 22,
+        "endColumn": 12,
+        "lineCount": 4
+      }
+    ],
+    "advent_2021/calendar-23.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 21,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 13,
+        "lineCount": 1
+      }
+    ],
+    "advent_2021/calendar-25.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2022/day-01.py": [
+      {
+        "rule": "unused-type-ignore-comment",
+        "startColumn": 70,
+        "endColumn": 84,
+        "lineCount": 1
+      }
+    ],
+    "advent_2022/day-08.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2022/day-10.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2022/day-12.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 39,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 26,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 31,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 26,
+        "lineCount": 1
+      },
+      {
+        "rule": "import-not-found",
+        "startColumn": 5,
+        "endColumn": 30,
+        "lineCount": 1
+      },
+      {
+        "rule": "unused-type-ignore-comment",
+        "startColumn": 64,
+        "endColumn": 78,
+        "lineCount": 1
+      },
+      {
+        "rule": "unused-type-ignore-comment",
+        "startColumn": 65,
+        "endColumn": 79,
+        "lineCount": 1
+      }
+    ],
+    "advent_2022/day-14.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2024/calendar-02.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2024/calendar-04.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2024/calendar-06.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2024/calendar-07.py": [
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 47,
+        "endColumn": 56,
+        "lineCount": 1
+      }
+    ],
+    "advent_2024/calendar-08.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2024/calendar-10.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2024/calendar-13.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2024/calendar-15.py": [
+      {
+        "rule": "import-not-found",
+        "startColumn": 7,
+        "endColumn": 18,
+        "lineCount": 1
+      }
+    ],
+    "advent_2024/calendar-18.py": [
+      {
+        "rule": "invalid-argument-type",
+        "startColumn": 31,
+        "endColumn": 38,
+        "lineCount": 1
+      }
+    ],
+    "advent_2024/calendar-24.py": [
+      {
+        "rule": "missing-union-attribute",
+        "startColumn": 4,
+        "endColumn": 52,
+        "lineCount": 1
+      }
+    ]
+  }
+}

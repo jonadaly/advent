@@ -1,5 +1,4 @@
 from collections import deque
-from typing import Dict
 
 # raw_cups = "389125467" # example
 raw_cups = "463528179"  # real
@@ -43,7 +42,7 @@ print(f"Part 1: result is {''.join(list(map(str, cups)))}")
 cups = [int(c) for c in raw_cups]
 cups += list(range(max(cups) + 1, 1_000_000 + 1))
 N_TURNS = 10_000_000
-cup_links: Dict[int, int] = {cups[i - 1]: cups[i] for i in range(1, len(cups))}
+cup_links: dict[int, int] = {cups[i - 1]: cups[i] for i in range(1, len(cups))}
 cup_links[cups[-1]] = cups[0]
 current_cup = cups[0]
 min_cup = min(cups)

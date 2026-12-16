@@ -16,7 +16,7 @@ for raw_instruction in raw_instructions:
         depth -= int(amount)
     else:
         raise RuntimeError
-print(f"Part 1: horizontal {horizontal} x depth {depth} = {horizontal*depth}")
+print(f"Part 1: horizontal {horizontal} x depth {depth} = {horizontal * depth}")
 
 horizontal = 0
 depth = 0
@@ -32,4 +32,4 @@ for raw_instruction in raw_instructions:
         aim -= int(amount)
     else:
         raise RuntimeError
-print(f"Part 2: horizontal {horizontal} x depth {depth} = {horizontal*depth}")
+print(f"Part 2: horizontal {horizontal} x depth {depth} = {horizontal * depth}")

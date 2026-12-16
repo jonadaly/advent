@@ -1,5 +1,6 @@
-from pathlib import Path
 import re
+from pathlib import Path
+
 import numpy as np
 
 raw_input = Path("04.txt").read_text().strip().split("\n")
@@ -15,7 +16,7 @@ def get_diagonals(char_array: np.ndarray) -> list[np.ndarray]:
         for i in reversed(range(1, char_array.shape[0]))
     ] + [
         np.diagonal(char_array[:, i:], axis1=0, axis2=1)
-        for i in range(0, char_array.shape[0])
+        for i in range(char_array.shape[0])
     ]
 
 

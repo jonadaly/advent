@@ -15,4 +15,4 @@ for i in range(256):
         0: fish[1],
     }
     if i in [79, 255]:
-        print(f"After {i+1} days there are {sum(fish.values())} fish")
+        print(f"After {i + 1} days there are {sum(fish.values())} fish")

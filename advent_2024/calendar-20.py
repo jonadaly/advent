@@ -1,7 +1,6 @@
 from collections import Counter
 from pathlib import Path
 
-
 raw_input = Path("20.txt").read_text().strip().split("\n")
 track = [list(line) for line in raw_input]
 start = next(

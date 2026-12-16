@@ -192,7 +192,6 @@ assignment = {i: None for i in range(WORKERS)}
 tasks_remaining = True
 # pprint.pprint(work_to_do)
 while tasks_remaining:
-
     response = requests.post(
         "http://localhost:7474/db/data/transaction/commit",
         json={
@@ -212,7 +211,6 @@ while tasks_remaining:
 
     for w in range(WORKERS):
         if assignment[w] is None or work_to_do[assignment[w]] == 0:
-
             # Start new assignment
             response = requests.post(
                 "http://localhost:7474/db/data/transaction/commit",
@@ -261,4 +259,4 @@ while tasks_remaining:
     # pprint.pprint(work_to_do)
 
 print(trail)
-print(f"Part 2: elapsed time {elapsed-1} seconds")
+print(f"Part 2: elapsed time {elapsed - 1} seconds")

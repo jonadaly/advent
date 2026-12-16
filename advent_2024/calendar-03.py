@@ -1,7 +1,5 @@
-from pathlib import Path
-
 import re
-
+from pathlib import Path
 
 MUL_PATTERN = re.compile(r"mul\((\d+),(\d+)\)")
 DONT_PATTERN = re.compile(r"don't\(\).*?do\(\)")

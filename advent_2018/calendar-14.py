@@ -8,7 +8,6 @@ current_ind = 0
 print(recipes, elf1_ind, elf2_ind)
 
 for i in range(100000000):
-
     combined = recipes[elf1_ind] + recipes[elf2_ind]
     for digit in str(combined):
         recipes.append(int(digit))

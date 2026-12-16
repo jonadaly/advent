@@ -9,7 +9,7 @@ class Day8Test {
         day.input =
             """
             RL
-            
+
             AAA = (BBB, CCC)
             BBB = (DDD, EEE)
             CCC = (ZZZ, GGG)
@@ -39,7 +39,7 @@ class Day8Test {
         day.input =
             """
             LR
-            
+
             11A = (11B, XXX)
             11B = (XXX, 11Z)
             11Z = (11B, XXX)

@@ -1,5 +1,6 @@
 import itertools
 from pathlib import Path
+
 import numpy as np
 
 raw_input = Path("08.txt").read_text().strip().split("\n")
@@ -22,7 +23,7 @@ def find_antinodes(
     max_possible_harmonics = abs(
         min(int(city.shape[0] / difference.real), int(city.shape[1] / difference.imag))
     )
-    my_range = range(0, max_possible_harmonics) if consider_harmonics else range(1, 2)
+    my_range = range(max_possible_harmonics) if consider_harmonics else range(1, 2)
     candidates_after = [antenna_1 + difference * i for i in my_range]
     candidates_before = [antenna_2 - difference * i for i in my_range]
     return {n for n in candidates_after + candidates_before if is_in_bounds(n)}

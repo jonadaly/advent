@@ -1,4 +1,5 @@
 from pathlib import Path
+
 import numpy as np
 
 raw_map, raw_movements = Path("15.txt").read_text().strip().split("\n\n")

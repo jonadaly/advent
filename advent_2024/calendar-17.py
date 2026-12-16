@@ -1,6 +1,5 @@
 from pathlib import Path
 
-
 # Parse input
 raw_input = Path("17.txt").read_text().strip().split("\n")
 A = int(raw_input[0].split(": ")[1])
@@ -20,17 +19,25 @@ while True:
     # print(f"{pointer=}, {instruction=}, {operand=}")
     combo = {0: 0, 1: 1, 2: 2, 3: 3, 4: A, 5: B, 6: C}
     match instruction, operand:
-        case 0, op: A = int(A/(2**combo[op]))
-        case 1, op: B = B ^ op
-        case 2, op: B = combo[op] % 8
-        case 3, op: pointer = op-2 if A != 0 else pointer
-        case 4, op: B = B ^ combo[op]
-        case 5, op: output.append(combo[op] % 8)
-        case 6, op: B = int(A/(2**combo[op]))
-        case 7, op: C = int(A/(2**combo[op]))
+        case 0, op:
+            A = int(A / (2 ** combo[op]))
+        case 1, op:
+            B = B ^ op
+        case 2, op:
+            B = combo[op] % 8
+        case 3, op:
+            pointer = op - 2 if A != 0 else pointer
+        case 4, op:
+            B = B ^ combo[op]
+        case 5, op:
+            output.append(combo[op] % 8)
+        case 6, op:
+            B = int(A / (2 ** combo[op]))
+        case 7, op:
+            C = int(A / (2 ** combo[op]))
     pointer += 2
 
-print(f"Part 1: output is {",".join(str(o) for o in output)}")
+print(f"Part 1: output is {','.join(str(o) for o in output)}")
 
 # Part 2: Brute forcing would take too long, so we need to work backwards from the desired output to find
 # the value of A.

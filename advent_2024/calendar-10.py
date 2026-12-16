@@ -1,6 +1,5 @@
 import numpy as np
 
-
 trail = np.genfromtxt("10.txt", delimiter=1, dtype=int)
 is_trailhead = np.where(trail == 0)
 trailheads = is_trailhead[0] + 1j * is_trailhead[1]

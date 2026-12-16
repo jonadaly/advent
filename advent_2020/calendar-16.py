@@ -1,12 +1,11 @@
 import re
 from collections import defaultdict
 from pathlib import Path
-from typing import Dict, List, Set
 
 import numpy as np
 
 raw_lines = Path("16.txt").read_text().strip().split("\n\n")
-fields: Dict[int, Set[int]] = {}
+fields: dict[int, set[int]] = {}
 any_field_validity = set()
 for raw_field in raw_lines[0].split("\n"):
     groups = re.match(r"^(.+): (\d+)-(\d+) or (\d+)-(\d+)$", raw_field).groups()
@@ -15,7 +14,7 @@ for raw_field in raw_lines[0].split("\n"):
     )
     any_field_validity |= fields[groups[0]]
 invalid_value_total = 0
-valid_tickets: List[List[int]] = []
+valid_tickets: list[list[int]] = []
 for other_ticket in raw_lines[2].split("\n")[1:]:
     all_valid = True
     values = list(map(int, other_ticket.split(",")))
@@ -27,12 +26,12 @@ for other_ticket in raw_lines[2].split("\n")[1:]:
         valid_tickets.append(values)
 print(f"Part 1: sum of invalid values is {invalid_value_total}")
 
-valid_values_per_field: Dict[int, Set[int]] = defaultdict(set)
+valid_values_per_field: dict[int, set[int]] = defaultdict(set)
 for valid_ticket in valid_tickets:
     for i, value in enumerate(valid_ticket):
         valid_values_per_field[i].add(value)
 
-field_map: Dict[int, str] = {}
+field_map: dict[int, str] = {}
 while True:
     if len(field_map) == len(fields):
         break

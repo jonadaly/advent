@@ -78,7 +78,7 @@ def simulate_scan(
                 continue
             cavern[curr_y, curr_x] = "o"
             break
-    return -1  # Can't get here, satisfy mypy
+    return -1  # Unreachable
 
 
 num_blocks_p1 = simulate_scan(

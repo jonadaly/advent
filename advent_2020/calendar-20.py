@@ -1,7 +1,6 @@
 import hashlib
 import math
 from pathlib import Path
-from typing import Dict, List, Tuple
 
 # import re
 import numpy as np
@@ -47,7 +46,7 @@ class Tile:
 
 
 def match_tile(
-    original_tile: Tile, original_edge: str, all_tiles: Dict[int, Tile]
+    original_tile: Tile, original_edge: str, all_tiles: dict[int, Tile]
 ) -> Tile:
     """
     Returns a matching tile, oriented correctly.
@@ -75,7 +74,7 @@ def match_tile(
 
 def get_matches_for_hash(
     ignore_tile_id: int, hash_to_match: str
-) -> List[Tuple[str, str]]:
+) -> list[tuple[str, str]]:
     # Find a piece matching this edge.
     candidates = []
     for tile_id, hashes in edge_hashes.items():
@@ -111,7 +110,7 @@ def get_opposite_edge(edge: str) -> str:
 raw_tiles = Path("20.txt").read_text().strip().split("\n\n")
 
 tile_map = {}
-tiles: Dict[int, Tile] = {}
+tiles: dict[int, Tile] = {}
 for raw_tile in raw_tiles:
     tile_lines = raw_tile.split("\n")
     tile_id = int(tile_lines[0][5:-1])
@@ -209,4 +208,4 @@ for i in range(8):
         final_image = np.fliplr(final_image)
 N_HASHES_IN_MONSTER = 15
 total_hashes = np.sum(final_image == b"#")
-print(f"Part 2: roughness is {total_hashes - len(matches)*N_HASHES_IN_MONSTER}")
+print(f"Part 2: roughness is {total_hashes - len(matches) * N_HASHES_IN_MONSTER}")

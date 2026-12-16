@@ -1,6 +1,5 @@
-from functools import lru_cache
+from functools import cache
 from pathlib import Path
-from typing import Tuple
 
 input_raw = Path("21.txt").read_text().strip().split("\n")
 
@@ -35,7 +34,7 @@ while True:
     if p2_score >= 1000:
         break
 
-print(f"Part 1: product is {total_rolls*min(p1_score, p2_score)}")
+print(f"Part 1: product is {total_rolls * min(p1_score, p2_score)}")
 
 
 # Part 2
@@ -45,14 +44,14 @@ print(f"Part 1: product is {total_rolls*min(p1_score, p2_score)}")
 POSSIBILITIES = {3: 1, 4: 3, 5: 6, 6: 7, 7: 6, 8: 3, 9: 1}
 
 
-@lru_cache(maxsize=None)
+@cache
 def play_game_from(
     _p1_space: int,
     _p2_space: int,
     _p1_score: int,
     _p2_score: int,
     is_player_1_turn: bool,
-) -> Tuple[int, int]:
+) -> tuple[int, int]:
     """
     Recursive function that calculates the number of wins given a starting state (position/score for each player,
     as well as whose turn it is). Makes use of a cache so as to not repeat work. Returns the number of possible

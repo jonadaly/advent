@@ -1,6 +1,6 @@
-from typing import Counter
-from pathlib import Path
 import re
+from collections import Counter
+from pathlib import Path
 
 raw_machines = Path("14.txt").read_text().strip().split("\n")
 WIDTH = 101
@@ -57,4 +57,4 @@ for i in range(10_000):
 print_robots(all_states[idx_min_safety_factor])
 print(f"Part 1: safety factor after 100 s is {calc_safety_factor(all_states[99])}")
 # Assume Christmas tree in the pattern means a low safety factor, because robots are going to be close together somewhere
-print(f"Part 2: xmas tree after {idx_min_safety_factor+1} seconds")
+print(f"Part 2: xmas tree after {idx_min_safety_factor + 1} seconds")

@@ -1,17 +1,16 @@
 import math
 from pathlib import Path
-from typing import Tuple
 
 import numpy as np
 
 
 def translate(
-    location: Tuple[int, int], translation: Tuple[int, int]
-) -> Tuple[int, int]:
+    location: tuple[int, int], translation: tuple[int, int]
+) -> tuple[int, int]:
     return (location[0] + translation[0], location[1] + translation[1])
 
 
-def rotate(location: Tuple[int, int], angle_deg: int) -> Tuple[int, int]:
+def rotate(location: tuple[int, int], angle_deg: int) -> tuple[int, int]:
     rotated_x = (location[0] * np.cos(angle_deg * math.pi / 180)) - (
         location[1] * np.sin(angle_deg * math.pi / 180)
     )

@@ -263,7 +263,6 @@ oihcjpbsxqhxryfmlgktnujvza"""
 serials = inputs.split("\n")
 
 for combo in combinations(serials, 2):
-
     count = 0
     for i in range(len(combo[0])):
         if combo[0][i] == combo[1][i]:

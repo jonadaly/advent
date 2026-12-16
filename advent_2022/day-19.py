@@ -1,9 +1,7 @@
-from dataclasses import dataclass, field, replace
-from enum import Enum
-from functools import cache
-from pathlib import Path
 import re
-from typing import Generator, Optional
+from collections.abc import Generator
+from dataclasses import dataclass, field
+from pathlib import Path
 
 blueprints_raw: list[str] = Path("day-19-example.txt").read_text().strip().split("\n")
 
@@ -67,15 +65,12 @@ def simulate(
     blueprint: tuple,
     state: State,
     trail: list,
-    delayed_add: Optional[list] = None,
+    delayed_add: list | None = None,
 ) -> Generator[State, None, None]:
-    highest_cost_ore = max(
-        *blueprint[:4], blueprint[5]
-    )
+    highest_cost_ore = max(*blueprint[:4], blueprint[5])
     global best_so_far
 
     while remaining > 0:
-
         # Optimise - can't possibly make enough
         if (
             state.total[3] + state.active[3] * remaining + MAX_THEORETICAL[remaining]
@@ -103,7 +98,7 @@ def simulate(
             state.active[3] += delayed_add[3]
             delayed_add = None
 
-        trail.append(f"Minute {24-remaining}: {remaining} mins left " + str(state))
+        trail.append(f"Minute {24 - remaining}: {remaining} mins left " + str(state))
 
         # print(state)
 
@@ -164,10 +159,7 @@ def simulate(
             )
             trail.pop()
 
-        if (
-            state.total[0] >= blueprint[1]
-            and state.active[0] < highest_cost_ore
-        ):
+        if state.total[0] >= blueprint[1] and state.active[0] < highest_cost_ore:
             # print("Buying ore bot")
             copy_state = state.copy()
             copy_state.total[0] -= blueprint[1]
@@ -201,7 +193,7 @@ for blueprint in blueprints:
         remaining=24,
         blueprint=blueprint,
         state=State(),
-        trail=[f"24 left " + str(State())],
+        trail=["24 left " + str(State())],
     )
     list(states)
     quality_level = blueprint[0] * best_so_far

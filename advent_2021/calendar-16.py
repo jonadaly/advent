@@ -1,6 +1,6 @@
 import math
+from collections.abc import Callable
 from pathlib import Path
-from typing import Callable, List, Optional, Tuple
 
 from bitstring import BitArray
 
@@ -17,7 +17,7 @@ operators = {
 }
 
 
-def parse_first_packet(packet: BitArray, depth: Optional[int] = 1) -> Tuple[int, int]:
+def parse_first_packet(packet: BitArray, depth: int | None = 1) -> tuple[int, int]:
     """
     Parses the first packet found and returns a tuple containing the index of the first unparsed bit, and the
     packet value.
@@ -59,17 +59,17 @@ def parse_first_packet(packet: BitArray, depth: Optional[int] = 1) -> Tuple[int,
 
 
 def parse_multi_packet(
-    packets: BitArray, limit: Optional[int] = None, depth: Optional[int] = 1
-) -> Tuple[int, List[int]]:
+    packets: BitArray, limit: int | None = None, depth: int | None = 1
+) -> tuple[int, list[int]]:
     """
     Parses multiple packets and returns a tuple containing the index of the first unparsed bit, and a list of
     values from each packet.
     """
     pointer = 0
-    values: List[int] = []
+    values: list[int] = []
     while True:
         print(
-            f"{depth*'--'}> Parsing next packet ({len(values) + 1} of {limit or '?'})"
+            f"{depth * '--'}> Parsing next packet ({len(values) + 1} of {limit or '?'})"
         )
         end_index, value = parse_first_packet(packets[pointer:], depth=depth)
         pointer += end_index
